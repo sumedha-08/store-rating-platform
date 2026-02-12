@@ -19,6 +19,9 @@ node index.js
 cd frontend
 npm run dev
 
+### Credentials
+Admin User - admin@platform.com , password- Admin@123
+
 ## Form Validations
 - Name: 20-60 chars
 - Password: 8-16 chars, 1 uppercase & 1 special char
