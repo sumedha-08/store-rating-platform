@@ -13,13 +13,11 @@
 ## Installation
 ### Backend
 cd backend
-npm install
-npm run dev
+node index.js
 
 ### Frontend
 cd frontend
-npm install
-npm start
+npm run dev
 
 ## Form Validations
 - Name: 20-60 chars
